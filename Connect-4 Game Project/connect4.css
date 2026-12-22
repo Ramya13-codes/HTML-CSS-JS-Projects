@@ -1,0 +1,38 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    text-align:center;
+}
+
+#board{
+    height:540px;
+    width:630px;
+
+    background-color:palevioletred;
+    border: 10px solid navy;
+
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.tile{
+    height:80px;
+    width:80px;
+    margin:5px;
+
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 50%;
+    border:5px solid navy;
+
+}
+
+.red-piece{
+    background-color: red;
+}
+
+.yellow-piece{
+    background-color: yellow;
+}
