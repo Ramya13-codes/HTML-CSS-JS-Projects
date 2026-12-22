@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean | Premium Coffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">BREW <span>&</span> BEAN.</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="cart-button">
+                    Cart (<span id="cart-count">0</span>)
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="small-heading">FRESHLY ROASTED. BEAUTIFULLY BREWED.</p>
+
+                <h1>Good Coffee.<br>
+                    <span>Better Mornings.</span>
+                </h1>
+
+                <p>
+                    Discover the rich taste of carefully selected
+                    coffee beans, crafted for your perfect cup.
+                </p>
+
+                <button class="primary-button" id="shop-now">
+                    Explore Coffee →
+                </button>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1000"
+                     alt="Fresh coffee beans">
+            </div>
+        </section>
+
+
+        <!-- Categories -->
+        <section class="categories section" id="categories">
+
+            <div class="section-heading">
+                <p>EXPLORE OUR COLLECTION</p>
+                <h2>Shop By Category</h2>
+            </div>
+
+            <div class="category-container">
+
+                <div class="category-card" data-category="beans">
+                    <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=600"
+                         alt="Coffee Beans">
+                    <h3>Coffee Beans</h3>
+                </div>
+
+                <div class="category-card" data-category="ground">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600"
+                         alt="Ground Coffee">
+                    <h3>Ground Coffee</h3>
+                </div>
+
+                <div class="category-card" data-category="instant">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600"
+                         alt="Instant Coffee">
+                    <h3>Instant Coffee</h3>
+                </div>
+
+                <div class="category-card" data-category="kits">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600"
+                         alt="Coffee Kits">
+                    <h3>Coffee Kits</h3>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Products -->
+        <section class="products section" id="shop">
+
+            <div class="section-heading">
+                <p>OUR BEST SELLERS</p>
+                <h2>Featured Coffee Collection</h2>
+            </div>
+
+            <div class="shop-controls">
+                <input type="text" id="search-input"
+                       placeholder="Search your favourite coffee...">
+
+                <select id="category-filter">
+                    <option value="all">All Products</option>
+                    <option value="beans">Coffee Beans</option>
+                    <option value="ground">Ground Coffee</option>
+                    <option value="instant">Instant Coffee</option>
+                    <option value="kits">Coffee Kits</option>
+                </select>
+
+                <select id="sort-filter">
+                    <option value="default">Sort By</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="product-container" id="product-container">
+
+                <!-- JavaScript displays products here -->
+
+            </div>
+
+            <p id="no-products" hidden>No coffee products found!</p>
+
+        </section>
+
+
+        <!-- About -->
+        <section class="about section" id="about">
+
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900"
+                     alt="Coffee being prepared">
+            </div>
+
+            <div class="about-content">
+                <p>OUR STORY</p>
+                <h2>Every Cup Tells A Story.</h2>
+
+                <p>
+                    At Brew & Bean, we believe coffee is more than
+                    just a drink. It is a beautiful experience.
+
+                    We bring you carefully selected coffee,
+                    rich aromas and unforgettable flavours.
+                </p>
+
+                <a href="#shop" class="text-link">Discover Our Coffee →</a>
+            </div>
+
+        </section>
+
+
+        <!-- Promotional Banner -->
+        <section class="promo">
+            <p>BREW SOMETHING BEAUTIFUL</p>
+            <h2>Your Perfect Cup<br>Is Waiting.</h2>
+            <button class="primary-button" id="promo-button">
+                Shop Collection →
+            </button>
+        </section>
+
+
+        <!-- Newsletter -->
+        <section class="newsletter section">
+            <h2>Stay In The Loop!</h2>
+            <p>Get coffee updates and special offers.</p>
+
+            <form id="newsletter-form">
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>BREW & BEAN.</h2>
+        <p>Making every coffee moment special.</p>
+        <p>© 2026 Brew & Bean. All rights reserved.</p>
+    </footer>
+
+
+    <!-- Cart Modal -->
+    <div class="cart-overlay" id="cart-overlay">
+
+        <div class="cart-modal">
+
+            <div class="cart-header">
+                <h2>Your Shopping Cart</h2>
+                <button id="close-cart">✕</button>
+            </div>
+
+            <div id="cart-items"></div>
+
+            <div class="cart-footer">
+                <h3>Total: ₹<span id="cart-total">0</span></h3>
+                <button id="checkout-button">Proceed to Checkout</button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
